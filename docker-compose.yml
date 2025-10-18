@@ -1,0 +1,15 @@
+# ruta/docker-compose.yml
+version: '3.8'
+
+services:
+  icfes-checker:
+    build: .
+    ports:
+      - "8080:8080"
+      - "8000:8000"
+    environment:
+      - EMAIL_EMISOR=${EMAIL_EMISOR}
+      - EMAIL_PASSWORD=${EMAIL_PASSWORD}
+    volumes:
+      - ./app/data:/app/app/data
+    restart: unless-stopped

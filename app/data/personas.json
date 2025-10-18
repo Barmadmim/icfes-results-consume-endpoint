@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Freiner Drako",
+    "tipoDocumento": "CE",
+    "numeroDocumento": "1066602681",
+    "fechaNacimiento": "10/04/2007",
+    "identificacionUnica": "AC202436845622",
+    "email": "freinerpaternina613.samac@gmail.com"
+  },
+  {
+    "nombre": "Bryan Ramirez",
+    "tipoDocumento": "CE",
+    "numeroDocumento": "1064189508",
+    "fechaNacimiento": "29/11/2006",
+    "identificacionUnica": "AC202533181005",
+    "email": "barmdmin@gmail.com"
+  },
+  {
+    "nombre": "Isabella Ramirez",
+    "tipoDocumento": "TI",
+    "numeroDocumento": "1064191425",
+    "fechaNacimiento": "24/12/2007",
+    "identificacionUnica": "AC202533077377",
+    "email": "isabellaramirezmarquez@gmail.com"
+  }
+]

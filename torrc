@@ -1,0 +1,7 @@
+# ruta/torrc
+SOCKSPort 9050
+SOCKSPolicy accept 127.0.0.1
+SOCKSPolicy reject *
+Log notice file /var/log/tor/tor.log
+DataDirectory /var/lib/tor
+ExitPolicy reject *:*
